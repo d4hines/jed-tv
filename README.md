@@ -1,6 +1,6 @@
 # JED TV
 
-> A smart tv Linux Distro in Lean.
+> A smart tv Linux Distro in Lean. Made for [VibeCheck 2026](https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon)
 
 Our main proof results are around the init system and boot loader.
 
